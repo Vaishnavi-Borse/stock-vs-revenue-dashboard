@@ -1,0 +1,10 @@
+# How to run this project:
+# 1. Install these dependencies:  pip install -r requirements.txt
+# 2. Open the notebook:           jupyter notebook Stock_vs_Revenue_Dashboard.ipynb
+# 3. Run all cells.
+
+yfinance
+pandas
+requests
+beautifulsoup4
+matplotlib
